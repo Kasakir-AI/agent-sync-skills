@@ -1,0 +1,12 @@
+# Adapt to the Dockerfile's COPY inputs and the layout of the build context.
+.git
+**/.git
+**/.DS_Store
+**/*.log
+
+# Host dependencies and credentials
+**/node_modules
+**/.env
+**/.env.*
+**/.npmrc
+**/secrets/

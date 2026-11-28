@@ -1,0 +1,22 @@
+name: check
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  skills:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 scripts/check_skills.py
+      - run: python3 scripts/update_readme.py --check
+  checks-pass:
+    if: always()
+    needs: [skills]
+    runs-on: ubuntu-latest
+    steps:
+      - run: test "${{ needs.skills.result }}" = success
