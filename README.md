@@ -14,11 +14,13 @@ agent-sync skill install docker-expert
 agent-sync skill suggest --install --all
 ```
 
-Or with the [`skills` CLI](https://www.npmjs.com/package/skills) alone:
+Or with the [`skills` CLI](https://www.npmjs.com/package/skills) alone, pinned to a commit you checked:
 
 ```sh
-npx skills add Kasakir-AI/agent-sync-skills -s docker-expert
+npx skills add https://github.com/Kasakir-AI/agent-sync-skills/tree/<commit>/skills/docker-expert
 ```
+
+agent-sync's `skill install` pins it for you, to the commit its catalog was reviewed at.
 
 Add `--global` (agent-sync) or `-g` (`skills`) to install for every project instead of only the current one.
 
@@ -54,8 +56,8 @@ Add `--global` (agent-sync) or `-g` (`skills`) to install for every project inst
 | [zig-development](skills/zig-development/) | Build, test, and migrate Zig systems code with explicit memory ownership and error handling |
 <!-- skills:end -->
 
-agent-sync's catalog also suggests skills from other makers, such as Angular, Vercel, Cloudflare, Expo and
-Stripe. Those install from their makers' own repositories, so you always get their current versions.
+agent-sync's catalog also suggests skills from other makers, such as Angular, Vercel, Cloudflare and Anthropic.
+Those install from their makers' own repositories, each pinned to the commit that was reviewed.
 
 ## How a skill is laid out
 

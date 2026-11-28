@@ -8,7 +8,7 @@ description: Build and debug SolidJS interfaces and SolidStart routes using fine
 ## Establish the runtime
 
 - Check the lockfile for `solid-js`, `@solidjs/router`, and `@solidjs/start`. The primitives below follow Solid 1.x. For a Solid 2 project, check its migration notes before copying effect, store, or async code.
-- For a new project, use the [create-solid scaffolder](https://docs.solidjs.com/quick-start) (`npm create solid@latest` for npm). Select SolidStart when the app needs its server or file-based routing features. For an existing project, use the package manager and scripts in the repo.
+- For a new project, use the [create-solid scaffolder](https://docs.solidjs.com/quick-start) (`npm create solid@<version>` for npm, with the scaffolder version you checked rather than `@latest`). Select SolidStart when the app needs its server or file-based routing features. For an existing project, use the package manager and scripts in the repo.
 
 ## Keep reads reactive
 
